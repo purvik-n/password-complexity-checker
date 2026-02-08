@@ -1,0 +1,1 @@
+from .password_checker import check_password_strength
